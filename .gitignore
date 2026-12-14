@@ -1,6 +1,7 @@
 # PyInstaller
 dist/
 build/
+output/
 *.spec
 
 # Virtual environment

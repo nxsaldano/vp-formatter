@@ -1,15 +1,15 @@
 from PyQt6.QtWidgets import (
+    QApplication,
     QWidget,
     QVBoxLayout,
     QLabel,
     QTextEdit,
     QPushButton,
 )
-from PyQt6.QtGui import QClipboard
-from PyQt6.QtWidgets import QApplication
 
-# self evident, but oh well. this is where the generated text shows up
+
 class OutputPanel(QWidget):
+    """Displays the generated caption in a read-only box with a copy button."""
 
     def __init__(self):
         super().__init__()
